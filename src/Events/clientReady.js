@@ -1,5 +1,4 @@
 const loadSlashCommand = require("../Loaders/loadSlashCommands")
-const {ActivityType} = require("discord.js")
 const {CURRENT_VERSION, migrateAllGuildConfigs} = require("../Fonctions/guildConfigMigrations");
 
 module.exports = async bot => {
