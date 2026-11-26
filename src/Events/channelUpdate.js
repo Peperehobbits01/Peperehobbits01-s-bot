@@ -4,6 +4,9 @@ const {getGuildConfig} = require("../Fonctions/guildConfig.js")
 
 module.exports = async (bot, oldChannel, newChannel) => {
 	if (!oldChannel.guild || oldChannel.type === Discord.ChannelType.DM) return;
+	const config = await getGuildConfig(bot, guild.id);
+	const logsChannel = guild.channels.cache.get(config.logsChannelChannel);
+	if (!logsChannel || typeof logsChannel.send !== "function") return;
 
 	const guild = oldChannel.guild;
 	const changes = [];
@@ -136,17 +139,6 @@ module.exports = async (bot, oldChannel, newChannel) => {
 	}
 
 	if (!changes.length) return;
-
-	let config;
-	try {
-		config = await getGuildConfig(bot, guild.id);
-	} catch (error) {
-		bot.function.botLogsFile.error(`Impossible de lire la configuration des journaux du serveur ${guild.id} :`, error);
-		return;
-	}
-
-	const logsChannel = guild.channels.cache.get(config.logsChannelChannel);
-	if (!logsChannel || typeof logsChannel.send !== "function") return;
 
 	const auditTypes = new Set(permissionActions);
 	if (changes.some(change => change.auditKeys.length)) {
