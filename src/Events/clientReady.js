@@ -19,8 +19,6 @@ module.exports = async bot => {
 
 	await loadSlashCommand(bot)
 
-	bot.user.setPresence({activities: [{name: "la version 1.9.1", type: ActivityType.Watching}], status: "online"})
-
 	bot.function.botLogsFile.info(`Je suis connecté à ${bot.user.tag}!`)
 
 	await bot.function.processExpiredBans(bot).then(() =>

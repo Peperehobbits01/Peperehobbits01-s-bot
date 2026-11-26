@@ -1,6 +1,16 @@
 const Discord = require("discord.js")
+const {ActivityType} = require("discord.js");
 require("dotenv").config({ quiet: true });
-const bot = new Discord.Client({intents: 3276799})
+const bot = new Discord.Client({
+	intents: 3276799,
+	presence: {
+		activities: [{
+			name: "la version 1.9.1",
+			type: ActivityType.Watching
+		}],
+		status: "online"
+	}
+})
 const loadCommands = require("./src/Loaders/loadCommands")
 const loadEvents = require("./src/Loaders/loadEvents")
 const os = require("node:os");
@@ -28,7 +38,7 @@ botLogsFile.debug("Le mode débogage est actif !")
 botLogsFile.info(`Tourne sur ${os.type()} ${os.release()} sur l'architecture : ${os.arch()}.`)
 
 loadEvents(bot);
-loadCommands(bot, process.cwd() + "/src/Commandes").then(r =>
+loadCommands(bot).then(r =>
 	bot.login(process.env.DISCORD_TOKEN)
 );
 
