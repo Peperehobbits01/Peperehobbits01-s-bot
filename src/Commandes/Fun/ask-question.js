@@ -10,7 +10,7 @@ const answers = [
 	'Oui.',
 	'Non.',
 	'Les signes pointent vers Oui.',
-	'Je sais pas.',
+	'Je ne sais pas.',
 	'Réponse brumeuse, réessayer.',
 	'Demander à nouveau plus tard.',
 	'Mieux vaut ne pas te dire maintenant.',
@@ -21,7 +21,10 @@ const answers = [
 	'Mes sources disent non.',
 	'Les perspectives ne sont pas si bonnes.',
 	'Très douteux.',
-	'Je crois que je dois creuser plus la question.'
+	'Je crois que je dois creuser plus la question.',
+	'Je l\'ignore.',
+	'Je vous demande pardon ?',
+	'Je ne suis pas sûr d\'avoir compris votre question.'
 ];
 
 module.exports = {
