@@ -24,31 +24,24 @@ body:
     id: reproduction
     attributes:
       label: Reproduction
-      description: You must provide a way to reproduce the problem.
-      placeholder: Make the list of the things you did for it to trigger
+      description: Please provide a way to reproduce the problem.
+      placeholder: Make a list of the things you did for it to trigger
     validations:
       required: true
 
   - type: dropdown
-    id: system
-    attributes:
-      label: System
-      description: Please select the system that the reported issue pertains to.
-      options:
-        - "Giveaway System"
-        - "Fun System"
-        - "Modération System"
-        - "Expérience System"
-        - "Logs System"
-        - "Other components of the software"
-    validations:
-      required: true
-
-  - type: textarea
     id: version
     attributes:
-      label: What version of the software are you running?
-      description: Please provide the version number and if it is a the dev version just say it.
+      label: What version of the software are you running on ?
+      description: Please select the correct version number or select dev if you are running the bot from the dev branch.
+      options:
+        - "1.9.2"
+        - "1.9.1"
+        - "1.9.0"
+        - "1.8.x"
+        - "1.7.x"
+        - "dev"
+        - "I am running on an older version."
     validations:
       required: true
 
@@ -56,7 +49,7 @@ body:
     id: logs
     attributes:
       label: Relevant log output
-      description: Please copy and paste any relevant log output. This will be automatically formatted into code, so no need for backsticks.
+      description: Please copy and paste any relevant log output. This will be automatically formatted into code, so no need for backsticks. Logs can be found in the logs folder.
       render: Shell
 
   - type: checkboxes

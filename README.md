@@ -50,7 +50,11 @@ For the others simply run :
 node main
 ```
 
-VScode support for it's run feature is planned to be added in the feature, but there is no ETA for it.
+or
+
+```shell
+node --inspect main.js
+```
 
 # Project architecture
 

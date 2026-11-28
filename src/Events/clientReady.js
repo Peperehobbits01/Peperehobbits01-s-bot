@@ -1,25 +1,21 @@
 const loadSlashCommand = require("../Loaders/loadSlashCommands")
-const {ActivityType} = require("discord.js")
 const {CURRENT_VERSION, migrateAllGuildConfigs} = require("../Fonctions/guildConfigMigrations");
 
 module.exports = async bot => {
-	let result;
 	try {
-		result = await migrateAllGuildConfigs(bot);
+		const result = await migrateAllGuildConfigs(bot);
+
+		if (result.migrated === 0) {
+			bot.function.botLogsFile.info(`Aucune ligne à migrer vers la v${CURRENT_VERSION}.`);
+		} else {
+			bot.function.botLogsFile.info(`Terminé : ${result.migrated} mise(s) à jour, ${result.failed} échec(s).`);
+		}
 	} catch (error) {
 		bot.function.botLogsFile.error("Échec des migrations de configuration :", error);
 		return;
 	}
 
-	if (result.migrated === 0) {
-		bot.function.botLogsFile.info(`Aucune ligne à migrer vers la v${CURRENT_VERSION}.`);
-	} else {
-		bot.function.botLogsFile.info(`Terminé : ${result.migrated} mise(s) à jour, ${result.failed} échec(s).`);
-	}
-
 	await loadSlashCommand(bot)
-
-	bot.user.setPresence({activities: [{name: "la version 1.9.1", type: ActivityType.Watching}], status: "online"})
 
 	bot.function.botLogsFile.info(`Je suis connecté à ${bot.user.tag}!`)
 
