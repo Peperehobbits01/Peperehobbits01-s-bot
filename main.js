@@ -1,5 +1,9 @@
 const Discord = require("discord.js")
 const {ActivityType} = require("discord.js");
+const loadCommands = require("./src/Loaders/loadCommands")
+const loadEvents = require("./src/Loaders/loadEvents")
+const os = require("node:os");
+const botLogsFile = require("./src/Fonctions/botLogsFile.js");
 require("dotenv").config({ quiet: true });
 const bot = new Discord.Client({
 	intents: 3276799,
@@ -11,9 +15,6 @@ const bot = new Discord.Client({
 		status: "online"
 	}
 })
-const loadCommands = require("./src/Loaders/loadCommands")
-const loadEvents = require("./src/Loaders/loadEvents")
-const os = require("node:os");
 
 bot.commands = new Discord.Collection()
 bot.buttons = new Discord.Collection()
@@ -31,8 +32,6 @@ bot.function = {
 	shuffleArray: require("./src/Fonctions/shuffleArray.js"),
 	voiceCallXpCalculation: require("./src/Fonctions/voiceCallXpCalculation.js"),
 }
-
-const botLogsFile = require("./src/Fonctions/botLogsFile.js");
 
 botLogsFile.debug("Le mode débogage est actif !")
 botLogsFile.info(`Tourne sur ${os.type()} ${os.release()} sur l'architecture : ${os.arch()}.`)
