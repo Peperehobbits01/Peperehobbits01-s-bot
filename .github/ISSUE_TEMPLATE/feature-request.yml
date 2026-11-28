@@ -13,24 +13,9 @@ body:
   - type: textarea
     id: feature
     attributes:
-      label: Feature?
+      label: What is the Feature ?
       description: Please describe the feature you are requesting in detail
       placeholder: describe....
-    validations:
-      required: true
-
-  - type: dropdown
-    id: system
-    attributes:
-      label: System
-      description: Please select the system that the requested feature pertains to.
-      options:
-        - "Giveaway System"
-        - "Fun System"
-        - "Modération System"
-        - "Expérience System"
-        - "Logs System"
-        - "Other components of the software"
     validations:
       required: true
 
