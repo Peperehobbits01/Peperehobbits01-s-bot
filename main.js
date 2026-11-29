@@ -9,7 +9,7 @@ const bot = new Discord.Client({
 	intents: 3276799,
 	presence: {
 		activities: [{
-			name: "la version 1.9.3",
+			name: process.env.BOT_STATUS,
 			type: ActivityType.Watching
 		}],
 		status: "online"
