@@ -9,7 +9,7 @@ const bot = new Discord.Client({
 	intents: 3276799,
 	presence: {
 		activities: [{
-			name: "la version 1.9.2",
+			name: "la version 1.9.3",
 			type: ActivityType.Watching
 		}],
 		status: "online"
@@ -37,7 +37,7 @@ botLogsFile.debug("Le mode débogage est actif !")
 botLogsFile.info(`Tourne sur ${os.type()} ${os.release()} sur l'architecture : ${os.arch()}.`)
 
 loadEvents(bot);
-loadCommands(bot).then(r =>
+loadCommands(bot).then(() =>
 	bot.login(process.env.DISCORD_TOKEN)
 );
 

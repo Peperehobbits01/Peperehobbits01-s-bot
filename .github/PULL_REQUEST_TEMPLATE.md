@@ -1,4 +1,4 @@
-# Before submitting please our [Code Of Conduct](https://github.com/Peperehobbits01/Peperehobbits01-s-bot/blob/main/.github/CODE_OF_CONDUCT.md) and our [Contributing guidelines](https://github.com/Peperehobbits01/Peperehobbits01-s-bot/blob/main/.github/CONTRIBUTING.md)
+# Before submitting please our [Code Of Conduct](CODE_OF_CONDUCT.md) and our [Contributing guidelines](CONTRIBUTING.md)
 
 ## What is the purpose of this pull request?
 

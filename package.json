@@ -1,13 +1,13 @@
 {
-	"name": "peperehobbits01-bot",
-	"version": "1.9.1",
-	"description": "A Discord bot developed by Peperehobbits01 for usage on his Discord at first.",
+	"name": "multivetis-bot",
+	"version": "1.9.2",
+	"description": "A Discord bot developed by Peperehobbits for usage on his Discord at first.",
 	"main": "main.js",
 	"scripts": {
 		"dev": "node main",
 		"debug": "node --inspect main.js"
 	},
-	"author": "Peperehobbits01",
+	"author": "Peperehobbits",
 	"license": "LGPL-3.0-or-later",
 	"dependencies": {
 		"@discordjs/rest": "^2.6.3",
