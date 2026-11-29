@@ -6,7 +6,7 @@ ensures order, consistency, and organization.
 as invalid unless they're followed. Don't worry, they're not too hard :).*
 
 1. Read the [code of conduct](CODE_OF_CONDUCT.md), and do not contribute if you disagree with it.
-2. Fork the repository ([fork](https://github.com/Peperehobbits01/Multivetis-bot/fork));
+2. Fork the repository ([fork](https://github.com/Peperehobbits/Multivetis-bot/fork));
 3. Create a new branch based of the dev branch with a description of the changes you're making (`git checkout -b super-brief-description`);
 4. Make any changes you need, ensuring you add what you've changed in the commit message, and you start with feat:,
    fix:, refactor:, or BREAKING:. If you're making big changes, use multiple commits for clarity (
