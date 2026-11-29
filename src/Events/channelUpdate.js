@@ -4,11 +4,11 @@ const {getGuildConfig} = require("../Fonctions/guildConfig.js")
 
 module.exports = async (bot, oldChannel, newChannel) => {
 	if (!oldChannel.guild || oldChannel.type === Discord.ChannelType.DM) return;
+	const guild = oldChannel.guild;
 	const config = await getGuildConfig(bot, guild.id);
 	const logsChannel = guild.channels.cache.get(config.logsChannelChannel);
 	if (!logsChannel || typeof logsChannel.send !== "function") return;
 
-	const guild = oldChannel.guild;
 	const changes = [];
 	const permissionChanges = [];
 	const permissionActions = new Set();

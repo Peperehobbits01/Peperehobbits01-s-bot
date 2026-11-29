@@ -1,6 +1,6 @@
 {
   "name": "multivetis-bot",
-  "version": "1.9.3",
+  "version": "1.9.4",
   "description": "A Discord bot developed by Peperehobbits for usage on his Discord at first.",
   "main": "main.js",
   "scripts": {
