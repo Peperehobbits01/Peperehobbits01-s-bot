@@ -1,8 +1,6 @@
-# Presentation of Peperehobbits01's bot
+# Presentation of the Multivetis bot
 
-Peperehobbits01's bot is a multipurpose Discord bot using discord.js to connect to Discord. It is mostly made for the
-Discord server of the youtubeur Peperehobbits01, but it is designed to be usable on other servers. No system can be disabled, and it is
-not planned as a feature. So if a system isn't to your liking, I commanded looking for another Discord bot then Peperehobbits01's bot.
+The Multivetis bot is a multipurpose Discord bot using discord.js to connect to Discord. It is mostly made for the Discord server of the youtubeur Peperehobbits, but it is designed to be usable on other servers. Systems can technically be disabled by not being configured, and it is not planned to make actually toggles in the future. So if a system isn't to your liking, I recommended looking for another Discord bot then Mutlivetis bot.
 
 ## Requirements to run/program the software
 
@@ -26,7 +24,7 @@ npm install
 
 #### Database setup :
 
-Use the peperehobbits01_s_bot.sql file after creating a database and import the file into it.
+Use the multivetis_bot.sql file after creating a database and import the file into it.
 
 #### Config files :
 
@@ -68,7 +66,7 @@ node --inspect main.js
 │   main.js
 │   package.json
 │   package-lock.json
-│   peperehobbits01_s_bot.sql
+│   multivetis_bot.sql
 │   README.md
 │
 └───src
