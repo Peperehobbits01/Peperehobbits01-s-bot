@@ -67,6 +67,10 @@ jobs:
             pkg.version = '${{ steps.bump.outputs.version }}';
             fs.writeFileSync('package.json', JSON.stringify(pkg, null, 2) + '\n');
           "
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add package.json
+          git commit -m "bump version to $RELEASE_VERSION"
 
       - name: Create git-cliff config
         run: |
@@ -171,8 +175,6 @@ jobs:
           git switch -c "$RELEASE_BRANCH"
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add package.json
-          git commit -m "bump version to $RELEASE_VERSION"
 
           gh auth setup-git
           REMOTE_SHA=$(git ls-remote origin "refs/heads/$RELEASE_BRANCH" | cut -f1)
