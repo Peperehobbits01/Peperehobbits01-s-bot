@@ -2,7 +2,7 @@ name: Feature request
 description: Request a new feature
 title: "[Feature]: "
 labels: [enhancement]
-assignees: Peperehobbits01
+assignees: Peperehobbits
   -
 body:
   - type: markdown

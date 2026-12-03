@@ -2,7 +2,7 @@ name: Bug Report
 description: File a bug report
 title: "[Bug]: "
 labels: [bug]
-assignees: Peperehobbits01
+assignees: Peperehobbits
   -
 body:
   - type: markdown

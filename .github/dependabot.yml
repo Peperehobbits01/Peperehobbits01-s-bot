@@ -6,7 +6,7 @@ updates:
       interval: daily
     open-pull-requests-limit: 10
     assignees:
-      - "Peperehobbits01"
+      - "Peperehobbits"
     labels:
       - "dependencies"
     commit-message:
